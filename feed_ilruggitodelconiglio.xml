@@ -1,17 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Il Ruggito del Coniglio</title>
     <description>Nato nel 1995, il programma cult di Rai Radio 2 quest'anno spegne 30 candeline. Da tre decenni Marco Presta e Antonello Dose, con la regia di Paolo Restuccia, ci accompagnano ogni mattina trasformando l'attualità in comicità: notizie e fatti del giorno diventano gag irresistibili e personaggi indimenticabili, interpretati da Paola Minaccioni, Max Paiella e Giancarlo Ratti. Alle musiche originali del Maestro Attilio Di Giovanni si aggiunge quest'anno la splendida voce di Ilaria Della Bidia, già protagonista di alcune delle indimenticabili canzoni del Coniglio. Ma i veri protagonisti restano sempre loro: gli ascoltatori. Con le loro voci, le loro storie e le loro risate, rendono il programma ogni giorno unico e inimitabile. Il Ruggito del Coniglio non è solo una trasmissione radiofonica: è un rituale mattutino, un punto di ritrovo, una grande famiglia allargata che da 30 anni ride di sé stessa e dell'Italia intera. Condotto da Marco Presta e Antonello Dose. Regia di Paolo Restuccia.  A cura di Ludovica Rossetti, Angelica De Rossi e Maria Lucia Schito.  </description>
     <link>https://www.raiplaysound.it/programmi/ilruggitodelconiglio</link>
+    <atom:link href="https://monsterkingu.github.io/ilruggito-feed/feed_ilruggitodelconiglio.xml" rel="self" type="application/rss+xml" />
     <language>it-it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:02:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:12:47 +0000</lastBuildDate>
     <itunes:author>RaiPlaySound</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Comedy" />
     <image>
       <url>https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg</url>
       <title>Il Ruggito del Coniglio</title>
       <link>https://www.raiplaysound.it/programmi/ilruggitodelconiglio</link>
     </image>
+    <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     <item>
       <title>Il Ruggito del Coniglio del 18/12/2026</title>
       <guid isPermaLink="false">ruggito-ContentItem-9581f3eb-5fa5-406c-957d-2ca03ca3b481</guid>
@@ -21,6 +25,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=zeojALn1AF6DL8rWpEnrJQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 18/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:24:03</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -33,6 +38,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=pHyJhkSDn5vJyoX7yyjS9QeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 17/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:27:22</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -45,6 +51,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=1YyO8A4pPpPlussqMItkpaXFEwvtgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 16/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Giancarlo Ratti. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:26:04</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -57,6 +64,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=ssSlash01a5B14F6pPpPluss6RohZZ6qu3geeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 15/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:23:49</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -69,6 +77,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=j7tHsVRh45sn867sYrwRhQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 14/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:28:43</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -81,6 +90,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=JwrNgmwA1F2nPissSlashblSVA4QeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 11/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:21:47</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -93,6 +103,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=Tbk9rSvNxD7b051CNL3KpPpPlussAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 10/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:17:51</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -105,6 +116,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=w5pPpPlussLKhWFNTMYeL3OfPcAKweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 09/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Giancarlo Ratti. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:19:47</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -117,6 +129,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=HzQsrEoAqOSWO5Ro3F8yDAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 08/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:25:11</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -129,6 +142,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=F4c8IXwIkMPX3L6fCZpPpPluss7IweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 07/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:22:18</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -141,6 +155,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=1wI36zymr2fKZfkBILZdpPpPlussweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 04/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:21:12</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -153,6 +168,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=XXIkg6AUwRnpPpPlussxXxLs5uhWgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 03/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:20:49</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -165,6 +181,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=Zst97dXlHSqw2Fc1DbPQOgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 02/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Giancarlo Ratti. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:22:05</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -177,6 +194,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=ppPpPlussb7BNIOvxxUDXPmLHM57QeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 01/12/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:20:31</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -189,6 +207,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=kMJnzxjeQ0CIo7n2gBcOwQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 30/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:21:27</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -201,6 +220,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=pPpPlussrQRxcU23tyHdXJDEyM2AAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 27/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:20:34</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -213,6 +233,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=G0K8BpWWIurS5kZxdrXWdweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 26/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:20:32</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -225,6 +246,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vmtoUcb1CqsQhAirCUhbDAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 25/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio a Milano Giancarlo Ratti Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:18:58</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -237,6 +259,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=j7QELdS5Zf0HPDuP3szl6weeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 24/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose.  Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:21:02</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -249,6 +272,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=CAkKtwxtSpMGaRV2o79tFgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 23/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>02:22:57</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -261,6 +285,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=2zVOMkbqGopPpPlussZVdcV8z98wAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 20/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>00:47:18</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -273,6 +298,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=6qrg78o3OHaJfw8QNxssSlashL2QeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 19/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:11</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -285,6 +311,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=o8bA8bMQRYWEpuIhLzsz7geeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 18/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:50:02</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -297,6 +324,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=pWeW8Qwv50WlH2tQ2xO1gQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 17/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:44:40</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -309,6 +337,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=xEz9112ZFNYdemfGdEJApPpPlussgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 16/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:47:33</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -321,6 +350,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=YyrvpPpPlussBJ7y71lGSssSlashjAHoPngeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 13/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:59</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -333,6 +363,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=Pe3YHH9Z6vVFFeS8wT4G4QeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 12/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:21</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -345,6 +376,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=DVncRDQULg5gG5EwPD7KCgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 11/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:44:22</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -357,6 +389,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=33ssSlashbNrSM2lE7TS7bJxdnZweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 10/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:47:22</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -369,6 +402,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=pPpPlussuFFvHnaX4e5YfmVbdBxmAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 09/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:49:03</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -381,6 +415,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=RCPebdMjRYyaZKlBPf0WHAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 06/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:42:10</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -393,6 +428,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=UVDtmprjNf8y5GjDBteimAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 05/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:47:22</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -405,6 +441,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=W06PMhL12x2TLDF3bnPZVAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 04/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:43:43</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -417,6 +454,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=ABssSlashHL6xPDcSNLLfVDEvzIAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 03/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:43:26</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -429,6 +467,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=7ujaxFLscrHJHRckpPpPlussTPswgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 02/11/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:49:33</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -441,6 +480,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=E4BZutgcYHVTBNUZhsMpPpPlussssSlashweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 30/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:15:46</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -453,6 +493,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=c3LssSlashilVkLpPpPlussRTxIDnMcBx2geeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 29/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Giancarlo Ratti. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:49:13</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -465,6 +506,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=gJxBxgoiBpfKgtMwOcZKVQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 28/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:51:45</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -477,6 +519,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=Ucv3drVVITXFYDEUwD8j1geeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 27/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:50:17</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -489,6 +532,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=x86Qsd5cDJxNbeO7ssSlashgLd5AeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 26/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:53:24</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -501,6 +545,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=KQe3ZGMJWZ11lra6964ZkQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 23/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:50:16</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -513,6 +558,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=7y2AXCrccXCVafx4Zev1vQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 22/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:44:44</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -525,6 +571,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=VOjQSF740xFAVbRbHt9PwweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 21/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:46:58</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -537,6 +584,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=tNEmi7khQKJZJyqibNBi2AeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 20/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:46:28</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -549,6 +597,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=axf6rqP8jbEcyTpPpPlussNXUOTUweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 19/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito </itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:46:32</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -561,6 +610,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=fHgKoIZj1BMpQaw2kpPEkweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 16/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:45:11</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -573,6 +623,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=lTYOIpPpPlussede2gdBtgJj326XQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 15/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:54</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -585,6 +636,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=IAjRWHWassSlashDyoXEzGnC5TNweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 14/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Giancarlo Ratti. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:37</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -597,6 +649,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=UQssSlashCk0pPpPlussiKpPpPlusspx2LycV62C8QeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 13/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>00:46:15</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -609,6 +662,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=NOtRKZxouvissSlash1YVq5CLhIweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 12/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:31</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -621,6 +675,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=97bqjnhtrSbUssSlashIVPEOShyQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 09/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:45:53</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -633,6 +688,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=ltweRkzawLcHQcFnohGsrweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 08/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:47:19</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -645,6 +701,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=sfuWrtBR7iP3CrlAK2y3dgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 07/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:46:30</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -657,6 +714,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=8ozsZ6cTJ9yE4wT4wp3ZjQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 06/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:45:41</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -669,6 +727,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=kc4nf2HEQeOe6VFtaJNT9geeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 05/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:48</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -681,6 +740,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=nagFK36pPpPlussOTlssSlash3bC7z2WSaweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 02/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:00</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -693,6 +753,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=8WX1GF1rz1L2SwsfWySv6geeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 01/10/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:50:40</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -705,6 +766,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=nzETUZ0pdmpBbzWtFtb49weeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 30/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:52:17</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -717,6 +779,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=0E34pm0VZ5g7QiHJqhLWvgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 29/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:56:31</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -729,6 +792,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=I5opOvhYA9kCK6r5dZtEOgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 28/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:50:36</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -741,6 +805,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=sw1LjR7ssSlashZtKgi74KPwCy6weeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 25/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:56:05</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -753,6 +818,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=72BNX1rOqffqILBZ74rVaAeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 24/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:50:33</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -765,6 +831,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=VgmmCANUYuPAfKYK1fiXhQeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 23/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Paola Minaccioni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:50:41</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -777,6 +844,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=hHnstcVr294qwjWfTFVWAweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 22/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella e Attilio Di Giovanni. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:53:06</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -789,6 +857,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=vkRoLu6iLVE7Vyjuu6Ml0AeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 21/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito.</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:43</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -801,6 +870,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=jFvbxfLgw2kGgfSgo88h4QeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 18/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. In studio Max Paiella, Attilio Di Giovanni e Ilaria Della Bidia. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:28</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -813,6 +883,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=HGPssSlashWdNSHfWaEhKGMm3xMgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 17/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:48:58</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -825,6 +896,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=OKP5d6GucWqeddAIzuBp0AeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 16/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:49:52</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -837,6 +909,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=cl4Fy9vx1XEqknRk9LBSSgeeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 15/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:51:51</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
@@ -849,6 +922,7 @@
       <enclosure url="https://mediapolisvod.rai.it/relinker/relinkerServlet.htm?cont=xBkr5LpunGVzYKZwDaGiNweeqqEEqualeeqqEEqual" type="audio/mpeg" />
       <itunes:title>Il Ruggito del Coniglio del 14/09/2026</itunes:title>
       <itunes:summary>Con Marco Presta e Antonello Dose. Regia di Paolo Restuccia. A cura di Angelica De Rossi, Ludovica Rossetti e Maria Lucia Schito</itunes:summary>
+      <itunes:explicit>false</itunes:explicit>
       <itunes:duration>01:52:25</itunes:duration>
       <itunes:image href="https://www.raiplaysound.it/dl/img/2024/11/26/1732604750648_IL_RUGGITO_DEL_CONIGLIO-2048x2048.jpg" />
     </item>
