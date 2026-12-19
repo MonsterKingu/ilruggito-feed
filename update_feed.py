@@ -6,6 +6,7 @@ import requests
 
 SHOW_JSON_URL = "https://www.raiplaysound.it/programmi/ilruggitodelconiglio.json"
 SHOW_PAGE_URL = "https://www.raiplaysound.it/programmi/ilruggitodelconiglio"
+FEED_URL = "https://monsterkingu.github.io/ilruggito-feed/feed_ilruggitodelconiglio.xml"
 OUTPUT_FILE = "feed_ilruggitodelconiglio.xml"
 
 HEADERS = {
@@ -69,26 +70,50 @@ def build_feed():
             "duration": ep_duration,
         })
 
+    ET.register_namespace("itunes", "http://www.itunes.com/dtds/podcast-1.0.dtd")
+    ET.register_namespace("atom", "http://www.w3.org/2005/Atom")
+
     rss = ET.Element(
         "rss",
         {
             "version": "2.0",
             "xmlns:itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd",
+            "xmlns:atom": "http://www.w3.org/2005/Atom",
         },
     )
     channel = ET.SubElement(rss, "channel")
     ET.SubElement(channel, "title").text = title
     ET.SubElement(channel, "description").text = html.unescape(description)
     ET.SubElement(channel, "link").text = SHOW_PAGE_URL
+    ET.SubElement(
+        channel,
+        "{http://www.w3.org/2005/Atom}link",
+        {
+            "href": FEED_URL,
+            "rel": "self",
+            "type": "application/rss+xml",
+        },
+    )
     ET.SubElement(channel, "language").text = "it-it"
     ET.SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(timezone.utc))
-    ET.SubElement(channel, "itunes:author").text = "RaiPlaySound"
+    ET.SubElement(channel, "{http://www.itunes.com/dtds/podcast-1.0.dtd}author").text = "RaiPlaySound"
+    ET.SubElement(channel, "{http://www.itunes.com/dtds/podcast-1.0.dtd}explicit").text = "false"
+    ET.SubElement(
+        channel,
+        "{http://www.itunes.com/dtds/podcast-1.0.dtd}category",
+        {"text": "Comedy"},
+    )
 
     if image_url:
         img = ET.SubElement(channel, "image")
         ET.SubElement(img, "url").text = image_url
         ET.SubElement(img, "title").text = title
         ET.SubElement(img, "link").text = SHOW_PAGE_URL
+        ET.SubElement(
+            channel,
+            "{http://www.itunes.com/dtds/podcast-1.0.dtd}image",
+            {"href": image_url},
+        )
 
     for item in items:
         el = ET.SubElement(channel, "item")
@@ -98,12 +123,17 @@ def build_feed():
         ET.SubElement(el, "link").text = item["link"]
         ET.SubElement(el, "description").text = html.unescape(item["description"])
         ET.SubElement(el, "enclosure", {"url": item["audio_url"], "type": "audio/mpeg"})
-        ET.SubElement(el, "itunes:title").text = item["title"]
-        ET.SubElement(el, "itunes:summary").text = html.unescape(item["description"])
+        ET.SubElement(el, "{http://www.itunes.com/dtds/podcast-1.0.dtd}title").text = item["title"]
+        ET.SubElement(el, "{http://www.itunes.com/dtds/podcast-1.0.dtd}summary").text = html.unescape(item["description"])
+        ET.SubElement(el, "{http://www.itunes.com/dtds/podcast-1.0.dtd}explicit").text = "false"
         if item["duration"]:
-            ET.SubElement(el, "itunes:duration").text = item["duration"]
+            ET.SubElement(el, "{http://www.itunes.com/dtds/podcast-1.0.dtd}duration").text = item["duration"]
         if image_url:
-            ET.SubElement(el, "itunes:image", {"href": image_url})
+            ET.SubElement(
+                el,
+                "{http://www.itunes.com/dtds/podcast-1.0.dtd}image",
+                {"href": image_url},
+            )
 
     tree = ET.ElementTree(rss)
     ET.indent(tree, space="  ")
