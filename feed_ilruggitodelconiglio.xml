@@ -1,12 +1,12 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
   <channel>
     <title>Il Ruggito del Coniglio</title>
     <description>Nato nel 1995, il programma cult di Rai Radio 2 quest'anno spegne 30 candeline. Da tre decenni Marco Presta e Antonello Dose, con la regia di Paolo Restuccia, ci accompagnano ogni mattina trasformando l'attualità in comicità: notizie e fatti del giorno diventano gag irresistibili e personaggi indimenticabili, interpretati da Paola Minaccioni, Max Paiella e Giancarlo Ratti. Alle musiche originali del Maestro Attilio Di Giovanni si aggiunge quest'anno la splendida voce di Ilaria Della Bidia, già protagonista di alcune delle indimenticabili canzoni del Coniglio. Ma i veri protagonisti restano sempre loro: gli ascoltatori. Con le loro voci, le loro storie e le loro risate, rendono il programma ogni giorno unico e inimitabile. Il Ruggito del Coniglio non è solo una trasmissione radiofonica: è un rituale mattutino, un punto di ritrovo, una grande famiglia allargata che da 30 anni ride di sé stessa e dell'Italia intera. Condotto da Marco Presta e Antonello Dose. Regia di Paolo Restuccia.  A cura di Ludovica Rossetti, Angelica De Rossi e Maria Lucia Schito.  </description>
     <link>https://www.raiplaysound.it/programmi/ilruggitodelconiglio</link>
     <atom:link href="https://monsterkingu.github.io/ilruggito-feed/feed_ilruggitodelconiglio.xml" rel="self" type="application/rss+xml" />
     <language>it-it</language>
-    <lastBuildDate>Sat, 19 Dec 2026 14:22:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:25:33 +0000</lastBuildDate>
     <itunes:author>RaiPlaySound</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Comedy" />
